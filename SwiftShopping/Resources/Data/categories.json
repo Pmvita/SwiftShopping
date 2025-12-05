@@ -1,0 +1,39 @@
+[
+  {
+    "id": "all",
+    "name": "All",
+    "icon": null
+  },
+  {
+    "id": "electronics",
+    "name": "Electronics",
+    "icon": "iphone"
+  },
+  {
+    "id": "clothing",
+    "name": "Clothing",
+    "icon": "tshirt"
+  },
+  {
+    "id": "home",
+    "name": "Home",
+    "icon": "house"
+  },
+  {
+    "id": "books",
+    "name": "Books",
+    "icon": "book"
+  },
+  {
+    "id": "sports",
+    "name": "Sports",
+    "icon": "sportscourt"
+  },
+  {
+    "id": "beauty",
+    "name": "Beauty",
+    "icon": "sparkles"
+  }
+]
+
+
